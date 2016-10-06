@@ -1,6 +1,6 @@
 Android Core Concepts:
 
-**1. DecorView & ContentView Concept of view hierachy: **
+**1. DecorView & ContentView Concept of view hierachy**
 DecorView->LinearLayout(optional, depends on whether the actionbar is here)->ContentView + ToolBar(optional)
  
 **2. View-> View Group-> View Layout**
