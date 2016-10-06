@@ -26,3 +26,8 @@ Toolbar,
 TvView, 
 ViewPager
 ```
+
+**3. Basic Application Components**
+- Activity
+- Service
+- Fragment
