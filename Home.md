@@ -17,9 +17,9 @@ GridLayout,
 LinearLayout, 
 LinearLayoutCompat, 
 PagerTitleStrip, 
-RecyclerView, 
+RecyclerView, - Recommended for drawing list view and grid view 
 RelativeLayout, 
-SlidingDrawer, 
+SlidingDrawer,  - Deprecated
 SlidingPaneLayout, 
 SwipeRefreshLayout, 
 Toolbar, 
